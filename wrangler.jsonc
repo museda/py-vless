@@ -2,7 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "py-vless",
   "main": "src/entry.py",
-  "compatibility_date": "2025-09-24",
+  "compatibility_date": "2026-09-24",
   "compatibility_flags": ["python_workers"],
   "observability": {
     "enabled": true
