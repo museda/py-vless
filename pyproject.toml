@@ -3,7 +3,7 @@ name = "py-vless"
 version = "0.1.0"
 description = "A VLESS proxy on Cloudflare Workers, written in Python"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = ["workers-py"]
 
 [dependency-groups]
 dev = [
